@@ -37,7 +37,7 @@ actionable insights across the US market.
 - Calculated Fields & Parameters (Tableau)
 
 ## Dashboard Preview
-![Sales Dashboard](Sales_dashboard_preview.png)
+![Sales Dashboard](https://github.com/piyushwork228/Sales-Analysis-Tableau/blob/main/Sales%20dashboard%20preview.png)
 
 ## Files
 | File | Description |
